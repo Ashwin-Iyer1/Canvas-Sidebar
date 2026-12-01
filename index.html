@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Canvas To-Do Sidebar uses Canvas account data and stores your sidebar settings and tasks.">
+  <title>Privacy Policy | Canvas To-Do Sidebar</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #22223a;
+      --muted: #51566e;
+      --accent: #4536ac;
+      --lavender: #eeecfc;
+      --rule: #dcdff0;
+      --paper: #fff;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1.0625rem/1.65 "Avenir Next", system-ui, sans-serif;
+    }
+
+    .wrap {
+      width: min(64rem, calc(100% - 3rem));
+      margin-inline: auto;
+    }
+
+    header {
+      padding-block: clamp(2.25rem, 7vw, 5rem);
+      background: var(--lavender);
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .product {
+      margin: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0.35rem 0 0.65rem;
+      font-size: clamp(2.5rem, 6vw, 4.25rem);
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    .date {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9375rem;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 12rem) minmax(0, 42rem);
+      gap: clamp(2.5rem, 8vw, 6rem);
+      padding-block: clamp(2.25rem, 5vw, 3.75rem) 5rem;
+    }
+
+    nav {
+      align-self: start;
+      position: sticky;
+      top: 1.5rem;
+      padding-inline-start: 1.125rem;
+      border-inline-start: 3px solid var(--lavender);
+      font-size: 0.9375rem;
+    }
+
+    nav p {
+      margin: 0 0 0.35rem;
+      font-weight: 700;
+    }
+
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    nav a {
+      display: block;
+      padding-block: 0.25rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover {
+      text-decoration-thickness: 0.13em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    main > p:first-child {
+      margin: 0;
+      font-size: 1.1875rem;
+    }
+
+    section {
+      margin-block-start: 2rem;
+      padding-block-start: 1.5rem;
+      border-block-start: 1px solid var(--rule);
+      scroll-margin-block-start: 1rem;
+    }
+
+    h2 {
+      margin: 0 0 0.55rem;
+      font-size: 1.35rem;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    section p {
+      margin: 0;
+    }
+
+    section p + p {
+      margin-block-start: 0.85rem;
+    }
+
+    @media (max-width: 46rem) {
+      .layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      nav {
+        position: static;
+      }
+    }
+
+    @media print {
+      header {
+        padding-block: 0 1rem;
+        background: none;
+      }
+
+      .wrap {
+        width: 100%;
+      }
+
+      .layout {
+        display: block;
+        padding-block: 1rem 0;
+      }
+
+      nav {
+        display: none;
+      }
+
+      h2 {
+        break-after: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="product">Canvas To-Do Sidebar</p>
+      <h1>Privacy policy</h1>
+      <p class="date">Effective <time datetime="2026-12-01">December 1, 2026</time></p>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <nav aria-labelledby="contents">
+      <p id="contents">On this page</p>
+      <ul>
+        <li><a href="#canvas">Canvas data</a></li>
+        <li><a href="#storage">Local storage</a></li>
+        <li><a href="#sharing">Data sharing</a></li>
+        <li><a href="#controls">Your choices</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <p>Canvas To-Do Sidebar is a Chrome extension that shows your assignments, announcements, course progress, and personal tasks on Canvas dashboards and course home pages.</p>
+
+      <section id="canvas">
+        <h2>Canvas data</h2>
+        <p>The extension runs on Canvas sites under <code>instructure.com</code>. It uses your existing Canvas session to request your profile, course names and colors, and planner items such as assignments, quizzes, discussions, and announcements. It uses dates, submission status, and scores to show your work and progress. If your Canvas account has grading duties, it also shows how many submissions need grading.</p>
+        <p>When you mark a Canvas planner item complete or incomplete, the extension sends the requested change to Canvas, where Canvas saves it. It uses your Canvas session cookies and, where available, Canvas’s request verification token to make these requests.</p>
+      </section>
+
+      <section id="storage">
+        <h2>Local storage</h2>
+        <p>The extension uses Chrome’s local extension storage to remember personal tasks and their completion status, local edits to task titles, due dates, and courses, announcement read status, and display preferences. Your Canvas site and account ID keep these entries tied to the right account.</p>
+        <p>These entries stay in your Chrome profile. The extension keeps the Canvas data it displays in page memory while the Canvas page is open.</p>
+      </section>
+
+      <section id="sharing">
+        <h2>Data sharing</h2>
+        <p>The extension communicates only with the Canvas site you have open, over HTTPS. It uses your data solely to provide the sidebar and keeps it between your browser and that Canvas site. The extension’s use of data complies with the Chrome Web Store’s <a href="https://developer.chrome.com/docs/webstore/program-policies/policies#limited-use">Limited Use requirements</a>.</p>
+        <p>GitHub Pages hosts this policy and logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      </section>
+
+      <section id="controls">
+        <h2>Your choices</h2>
+        <p>You can delete personal tasks from the sidebar or remove the extension from Chrome to clear its local storage. To change the completion status of Canvas work, use the Canvas planner. Canvas keeps its own records when the extension is removed.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>For questions about this policy, contact Ashwin Iyer through the project’s <a href="https://github.com/Ashwin-Iyer1/Canvas-Sidebar/issues">public GitHub issue tracker</a>.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
