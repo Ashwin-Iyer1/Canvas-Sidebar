@@ -1,0 +1,13 @@
+#right-side-wrapper:has(> bettercampus-todo-list[data-standalone][data-ready])
+  :is(.Sidebar__TodoListContainer, [data-testid="ToDoSidebar"]),
+body:has(
+    #right-side-wrapper > bettercampus-todo-list[data-standalone][data-ready]
+  )
+  [data-testid^="widget-container-todo_list-widget-"] {
+  display: none !important;
+}
+@media (min-width: 768px) {
+  #right-side-wrapper:has(> bettercampus-todo-list[data-standalone]) {
+    display: block !important;
+  }
+}
